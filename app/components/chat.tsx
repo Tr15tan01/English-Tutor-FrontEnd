@@ -37,11 +37,14 @@ export default function Chat() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:8000/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: userMessage }),
-      });
+      const res = await fetch(
+        "https://english-tutor-backend-gk50.onrender.com",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: userMessage }),
+        },
+      );
       if (!res.ok) throw new Error("Network response was not ok");
       const data = await res.json();
       setMessages((prev) => [
