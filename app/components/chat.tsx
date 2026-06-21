@@ -38,7 +38,7 @@ export default function Chat() {
 
     try {
       const res = await fetch(
-        "https://english-tutor-backend-gk50.onrender.com",
+        "https://english-tutor-backend-gk50.onrender.com/chat",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
